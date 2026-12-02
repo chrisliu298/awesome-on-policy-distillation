@@ -855,6 +855,7 @@ OPD applied to non-text-reasoning settings — agents, multimodal models, diffus
 - [Hesitation-Aware On-Policy Distillation for Diffusion Language Models](https://arxiv.org/abs/2609.33301) *(2026)* — Extends trace-based diffusion-LM OPD to uncommitted proposals, which carry most teacher-student divergence.
 - [Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models](https://arxiv.org/abs/2609.15177) *(2026)* — Distills a diffusion LM's earlier-timestep predictions toward its own commit-time distribution, enabling aggressive parallel decoding.
 - [Uncertainty DMD: Restoring Diversity in Few-Step Autoregressive Video Distillation](https://arxiv.org/abs/2609.11265) *(2026)* — Restores stochasticity at the first chunk of DMD-distilled autoregressive video rollouts, preventing collapse from propagating through the cache.
+- [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/abs/2611.31184) *(2026)* — OPSD for efficient all-in-one image and video generation: a video codec prunes redundant condition tokens, and the student (pruned tokens + LoRA) matches the full-token teacher's velocity (MSE) on its own rollouts, on MiniMax-H3 Ref2VA and MiniMax-H3-Image. ([Code](https://github.com/Kiteretsu77/CodecOPSD))
 
 ### Embodied, Robotics, and Control
 
