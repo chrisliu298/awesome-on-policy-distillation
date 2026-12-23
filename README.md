@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <!-- entry-count-start --><a href="#contents"><img src="https://img.shields.io/badge/Entries-800-000000?style=for-the-badge&labelColor=000000" alt="Entries"></a><!-- entry-count-end -->
+  <!-- entry-count-start --><a href="#contents"><img src="https://img.shields.io/badge/Entries-802-000000?style=for-the-badge&labelColor=000000" alt="Entries"></a><!-- entry-count-end -->
   <a href="https://github.com/chrisliu298/awesome-on-policy-distillation/stargazers"><img src="https://img.shields.io/github/stars/chrisliu298/awesome-on-policy-distillation?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=000000&color=000000" alt="GitHub Stars"></a>
   <a href="https://github.com/chrisliu298/awesome-on-policy-distillation/network/members"><img src="https://img.shields.io/github/forks/chrisliu298/awesome-on-policy-distillation?style=for-the-badge&logo=github&logoColor=white&label=Forks&labelColor=000000&color=000000" alt="GitHub Forks"></a>
   <a href="https://github.com/chrisliu298/awesome-on-policy-distillation/commits"><img src="https://img.shields.io/github/last-commit/chrisliu298/awesome-on-policy-distillation?style=for-the-badge&logo=github&logoColor=white&label=Last%20Commit&labelColor=000000&color=000000" alt="Last Commit"></a>
@@ -81,6 +81,7 @@ A fast path through the field:
 - [From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.02179) *(2026)* — Analyzes how loss averaging, Adam momentum, and BF16 rounding mute differences between multi-teacher OPD signals.
 - [Divergence controls entropy in distillation](https://arxiv.org/abs/2610.03529) *(2026)* — Proves forward KL inflates and reverse KL deflates student entropy, attributing OPD's lower entropy to the divergence, not sampling.
 - [No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation](https://arxiv.org/abs/2609.39405) *(2026)* — Finds OPD task vectors compose with their RL teachers' and across tasks better than RL task vectors.
+- [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522) *(2026)* — Controlled multi-teacher OPD benchmark showing standard objectives match specialist composites on single-turn tasks while diverging sharply on multi-turn agentic environments. ([Code](https://github.com/aim-uofa/MOPD-Bench))
 
 ### Essays, Blog Posts, and Walkthroughs
 
@@ -970,6 +971,7 @@ Production training pipelines that use OPD as a post-training stage.
 | EasyDeL | JAX/Flax framework whose GKDTrainer distills onto student-generated completions via a generalized Jensen-Shannon objective | [repo](https://github.com/erfanzar/EasyDeL) |
 | SpecRoll | Exact speculative rollout serving adapts lightweight proposers at two timescales without changing the target policy distribution | [arXiv](https://arxiv.org/abs/2608.04962) |
 | Mixed Rollout Scheduling | Mix-aware session admission allocates cache by workload demand while preserving trainer-defined rollout mixtures across OPD plus reinforcement learning | [arXiv](https://arxiv.org/abs/2608.11152) |
+| MOPD-Bench | Unified GPU and TPU multi-teacher OPD training and evaluation platform across single-turn reasoning and multi-turn agentic environments | [arXiv](https://arxiv.org/abs/2612.36522), [repo](https://github.com/aim-uofa/MOPD-Bench) |
 
 ### Implementations
 
